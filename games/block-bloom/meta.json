@@ -1,0 +1,3 @@
+{ "title": "Block Bloom", "version": "1.0.0", "bg": "#86cb7d", "scripts": ["game.js"],
+  "sfx": ["click","tap","wood","thud","sparkle","shimmer","poplarge","cardslide","win","chime","fail"],
+  "font": { "name": "Fredoka (Milena Brandao, Hafontia)", "file": "@fontsource/fredoka/files/fredoka-latin-600-normal.woff2" } }
